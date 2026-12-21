@@ -23,19 +23,6 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Pedro%20Lucas-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-ferreira-892197242)
 
-##
-
-## 📌 Projeto em Destaque
-
-### 🏦 Sistema Bancário em Java
-
-💡 Simulação de operações bancárias reais via terminal
-
-🔹 CRUD completo de contas  
-🔹 Regras de negócio (saque, depósito e limite)  
-🔹 Tratamento de exceções e validações  
-
-🔗 [Ver projeto no GitHub](https://github.com/lucasferreira26-dev/digital_bank_system.git)
 
 ## 🌍 Idiomas
 
